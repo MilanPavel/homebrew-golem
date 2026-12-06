@@ -2,8 +2,8 @@
 # https://github.com/MilanPavel/golem. Change it there: the next release replaces
 # this file.
 cask "golem-app" do
-  version "0.25.0"
-  sha256 "c01019d021678fa1936dba53690cac442873c617343c3f3f50ccc7173b9a0b16"
+  version "0.26.0"
+  sha256 "210e46e37f9cef7ee9b11b40098242fa8c7ffbac8bed0282874d2c5941ba8812"
 
   url "https://github.com/MilanPavel/golem/releases/download/v#{version}/Golem-#{version}-darwin-arm64.dmg"
   name "Golem"
@@ -12,6 +12,9 @@ cask "golem-app" do
 
   depends_on arch: :arm64
   depends_on macos: ">= :ventura"
+
+  # The app updates itself (Tauri updater, signed feed), so brew upgrade leaves it alone.
+  auto_updates true
 
   app "Golem.app"
 
