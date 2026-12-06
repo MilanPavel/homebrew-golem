@@ -4,8 +4,8 @@
 class Golem < Formula
   desc "Personal AI agent that runs on your own machine"
   homepage "https://github.com/MilanPavel/golem"
-  url "https://github.com/MilanPavel/golem/releases/download/v0.24.1/golem-0.24.1-darwin-arm64.tar.gz"
-  sha256 "b0998de06f6de18959d7985b172ab36f02f8ce270545b2bdc6c8e368921ab59f"
+  url "https://github.com/MilanPavel/golem/releases/download/v0.25.0/golem-0.25.0-darwin-arm64.tar.gz"
+  sha256 "121417809834abacb42b83c21422fd68012c9cbd9119b549bd48fc3e23839f3d"
 
   depends_on arch: :arm64
   depends_on :macos
@@ -31,6 +31,7 @@ class Golem < Formula
       Before `brew uninstall golem`, remove them:
         golem uninstall
       Chats and settings stay in ~/.golem.
+      Install this formula or the golem-app cask, not both: they share one service.
     EOS
   end
 
