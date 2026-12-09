@@ -4,8 +4,8 @@
 class Golem < Formula
   desc "Personal AI agent that runs on your own machine"
   homepage "https://github.com/MilanPavel/golem"
-  url "https://github.com/MilanPavel/golem/releases/download/v0.26.0/golem-0.26.0-darwin-arm64.tar.gz"
-  sha256 "f3f17d7e59e9120d17c292aef971c4493bb9e8110a9b82fd38db6fb0234f2728"
+  url "https://github.com/MilanPavel/golem/releases/download/v0.28.0/golem-0.28.0-darwin-arm64.tar.gz"
+  sha256 "2b4c4f0a38558d0a97c54de9aab7a7389429435f21ba6ecdae195d7ac4dc50ec"
 
   depends_on arch: :arm64
   depends_on :macos
