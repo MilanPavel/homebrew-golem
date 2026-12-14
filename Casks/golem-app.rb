@@ -2,8 +2,8 @@
 # https://github.com/MilanPavel/golem. Change it there: the next release replaces
 # this file.
 cask "golem-app" do
-  version "0.28.0"
-  sha256 "aec1f9823002036ba620ee76dd272d2470859b6048d65c570f5e9fbbed63b043"
+  version "0.29.0"
+  sha256 "c2c551d84b65137ca16e4b8908c06da6b710a5e877b493802b207b3e446501fd"
 
   url "https://github.com/MilanPavel/golem/releases/download/v#{version}/Golem-#{version}-darwin-arm64.dmg"
   name "Golem"
